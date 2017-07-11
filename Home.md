@@ -1,3 +1,3 @@
 # Documentation
-* [[Backup ePorridge]]
+* [[Backup]]
 * [[Database setup]]
